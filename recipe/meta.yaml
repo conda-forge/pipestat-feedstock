@@ -1,5 +1,5 @@
 {% set name = "pipestat" %}
-{% set version = "0.14.0" %}
+{% set version = "0.15.0" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pipestat-{{ version }}.tar.gz
-  sha256: 1c329cd697424a5a4ee8bbd5642ab08c6f5ce52bc5e6554efecdfd3d75ac6160
+  sha256: fc8a6f78428989300eb48209726f86f366e0e6c49bdd6ff483d74208d578edf6
 
 build:
   number: 0
