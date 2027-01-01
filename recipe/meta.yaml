@@ -1,6 +1,5 @@
 {% set name = "pipestat" %}
-{% set version = "0.15.0" %}
-{% set python_min = "3.10" %}
+{% set version = "0.16.0" %}
 
 package:
   name: {{ name }}
@@ -8,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pipestat-{{ version }}.tar.gz
-  sha256: fc8a6f78428989300eb48209726f86f366e0e6c49bdd6ff483d74208d578edf6
+  sha256: 08430d7ceb5328f72de9772341adcda18ab4525efb652c40a8252c7e278277ed
 
 build:
   number: 0
@@ -24,14 +23,12 @@ requirements:
     - hatchling
   run:
     - python >={{ python_min }}
-    - setuptools
     - jsonschema
-    - logmuse >=0.2.5
-    - ubiquerg >=0.8.0
-    - yacman >=0.9.3
+    - logmuse >=0.3.0
+    - ubiquerg >=0.9.1
+    - yacman >=1.0.0
     - pyyaml
-    - pandas
-    - eido
+    - peppy >=0.50.0
     - jinja2
 
 test:
